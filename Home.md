@@ -2,7 +2,8 @@
 
 ## These are examples of codes to learn and practice Programming Basics with Visualg
 
-### Functions without parameter
+### Functions without parameters
+
 Algoritmo "FuncaoExemplo1"
 
 funcao prod: inteiro
@@ -22,8 +23,8 @@ m<--9
 res<-prod
 escreva (res)
 
-
 Fimalgoritmo
+
 
 ### Functions with parameters
 
